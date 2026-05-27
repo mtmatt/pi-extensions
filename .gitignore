@@ -1,0 +1,11 @@
+# Pi session data (lots of files, constantly updating)
+sessions/
+
+# Package manager installations
+npm/
+git/
+
+# Authentication and keys
+auth.json
+# Depending on your preference, models.json might contain API keys as seen in your ~/.pi/agent/models.json
+# models.json 

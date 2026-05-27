@@ -1,0 +1,6 @@
+{
+  "lastChangelogVersion": "0.75.5",
+  "defaultProvider": "google-vertex",
+  "defaultModel": "gemini-3.5-flash",
+  "defaultThinkingLevel": "medium"
+}
