@@ -1,0 +1,3 @@
+m/n=5.0 n=40 w=3: ['refuted(82213)', 'refuted(82226)', 'refuted(72774)', 'refuted(82182)', 'refuted(68275)']  (94s)
+m/n=5.0 n=40 w=4: ['timeout(169363)', 'timeout(271771)', 'timeout(219800)', 'timeout(224779)']  (964s)
+m/n=5.0 n=60 w=3: ['refuted(280934)', 'refuted(247237)', 'fixpoint(836)', 'fixpoint(613)', 'fixpoint(625)']  (106s)

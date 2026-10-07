@@ -1,0 +1,7 @@
+
+=== minimum resolution refutation width (saturation) on UNSAT random 3-CNF, m/n=5.0 ===
+n=16: min widths = [2, 2, 2, 3]
+n=20: min widths = [3, 3, 3, 3]
+n=24: min widths = [3, 3, 3, 3]
+n=28: min widths = [3, 3, 3, 3]
+n=32: min widths = [3, 3, 3, 3]

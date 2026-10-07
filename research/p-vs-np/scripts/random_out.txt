@@ -1,0 +1,11 @@
+
+=== random 3-CNF ===
+n=20 m/n=4.3: ('SAT', None, None); ('SAT', None, None); ('SAT', None, None); ('UNSAT', 'R', 3, -1); ('SAT', None, None)
+n=20 m/n=5.0: ('UNSAT', 'R', 2, -1); ('UNSAT', 'R', 2, -1); ('UNSAT', 'R', 2, -1); ('UNSAT', 'R', 2, -1); ('UNSAT', 'R', 3, -1)
+n=20 m/n=6.0: ('UNSAT', 'R', 2, -1); ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 2, -1); ('UNSAT', 'R', 3, -1)
+n=30 m/n=4.3: ('UNSAT', 'R', 3, -1); ('SAT', None, None); ('SAT', None, None); ('SAT', None, None); ('SAT', None, None)
+n=30 m/n=5.0: ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1)
+n=30 m/n=6.0: ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1)
+n=40 m/n=4.3: ('SAT', None, None); ('SAT', None, None); ('UNSAT', 'R', 3, -1); ('SAT', None, None); ('UNSAT', 'R', 3, -1)
+n=40 m/n=5.0: ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1)
+n=40 m/n=6.0: ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1); ('UNSAT', 'R', 3, -1)
